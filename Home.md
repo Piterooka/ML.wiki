@@ -8,3 +8,5 @@ https://www.nltk.org/book/
 ## Interesting things:
 
 https://github.com/parrt/dtreeviz - dtreeviz : Decision Tree Visualization
+
+https://towardsdatascience.com/please-stop-doing-these-5-things-in-pandas-9fbabea897aa - Stop Doing These 5 Things in Pandas
