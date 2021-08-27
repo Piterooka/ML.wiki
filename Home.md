@@ -15,3 +15,7 @@ https://towardsdatascience.com/please-stop-doing-these-5-things-in-pandas-9fbabe
 https://mljar.com/blog/visualize-decision-tree/ - Visualize a Decision Tree in 4 Ways with Scikit-Learn and Python
 
 ## YT channels
+
+
+## Machine Learning Server MS SQL
+https://towardsdatascience.com/machine-learning-in-sql-using-pycaret-87aff377d90c
